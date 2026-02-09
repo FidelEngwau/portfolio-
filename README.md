@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Portfolio</title>
+    <title>ENGWAU FIDEL</title>
     <style>
         
         * {
@@ -139,7 +139,7 @@
     </nav>
 
     <section id="home" class="hero">
-        <img src="https://via.placeholder.com/160" alt="My Profile Picture" class="profile-img">
+        <img src="C:\Users\FYDO\Desktop\pictures\WhatsApp Image 2025-12-14 at 15.00.47_84774986.jpg" alt="My Profile Picture" class="profile-img">
         <h1>Engwau Fidel</h1>
         <p>Aspiring Developer | Cyber security analyst | Tech Enthusiast</p>
     </section>
